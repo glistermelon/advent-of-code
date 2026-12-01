@@ -21,3 +21,5 @@ target/
 build/
 
 Gemfile.lock
+
+dist-newstyle

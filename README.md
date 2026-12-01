@@ -8,3 +8,4 @@
 * **2023** *(Retroactive)* - Java
 * **2024** - Python
 * **2025** - Python
+* **2026** - Haskell
