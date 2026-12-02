@@ -1,17 +1,14 @@
 module Main where
 
+import Common (commonMain)
+
 import Data.Text (Text)
 import qualified Data.Text as T
-import qualified Data.Text.IO as TIO
 import Data.Function ((&))
 import Data.Functor ((<&>))
 import Data.Map (Map)
 import qualified Data.Map as M
 import Data.Sort (sortOn)
-
-
-readInput :: Int -> IO Text
-readInput a = TIO.readFile $ "2026/inputs/" ++ (show a) ++ ".txt"
 
 
 sortedIdsAsc :: Text -> [Int]
@@ -30,7 +27,4 @@ part2 input = sortedIdsAsc input & take 3 & product
 
 
 main :: IO ()
-main = do
-    input <- readInput 1
-    putStrLn $ show $ part1 input
-    putStrLn $ show $ part2 input
+main = commonMain 1 part1 part2
