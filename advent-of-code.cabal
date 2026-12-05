@@ -90,3 +90,7 @@ executable day2
 executable day3
     import:     shared
     main-is:    3.hs
+
+executable day4
+    import:     shared
+    main-is:    4.hs
