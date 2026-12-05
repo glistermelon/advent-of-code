@@ -64,13 +64,16 @@ common shared
     default-extensions:
                       ScopedTypeVariables
                     , OverloadedStrings
+                    , NumericUnderscores
 
     -- Other library packages from which modules are imported.
-    build-depends:    base ^>=4.20.2.0
+    build-depends:    base ^>=4.22.0.0
                     , text
                     , containers
                     , sort
                     , array
+                    , split
+                    , extra
 
     -- Directories containing source files.
     hs-source-dirs:   2026/haskell
@@ -94,3 +97,7 @@ executable day3
 executable day4
     import:     shared
     main-is:    4.hs
+
+executable day5
+    import:     shared
+    main-is:    5.hs
