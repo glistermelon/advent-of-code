@@ -70,6 +70,7 @@ common shared
                     , text
                     , containers
                     , sort
+                    , array
 
     -- Directories containing source files.
     hs-source-dirs:   2026/haskell
@@ -85,3 +86,7 @@ executable day1
 executable day2
     import:     shared
     main-is:    2.hs
+
+executable day3
+    import:     shared
+    main-is:    3.hs
