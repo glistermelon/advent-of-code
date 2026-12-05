@@ -31,7 +31,7 @@ solvePart isPart1 input = do
     let gridHeight = length inputLines
     let grid = listArray
             ((1, 1), (gridWidth, gridHeight))
-            ([if c == '#' then Tree else Ground | c <- concat inputLines ])
+            ([ if c == '#' then Tree else Ground | c <- concat inputLines ])
     let squares = filter
             (all $ \p -> inGridRange p && grid ! p == Tree)
             [
