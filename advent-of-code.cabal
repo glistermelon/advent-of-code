@@ -47,16 +47,14 @@ extra-doc-files:    CHANGELOG.md
 -- Extra source files to be distributed with the package, such as examples, or a tutorial module.
 -- extra-source-files:
 
+
 common warnings
     ghc-options: -Wall
+
 
 common shared
     -- Import common warning flags.
     import:           warnings
-
-    -- Modules included in this executable, other than Main.
-    other-modules:
-                      Common
 
     -- LANGUAGE extensions used by modules in this package.
     -- other-extensions:
@@ -82,22 +80,37 @@ common shared
     default-language: Haskell2010
 
 
+library common-library
+    import: shared
+    hs-source-dirs: 2026/haskell/common
+    exposed-modules: Common
+
+
+common executable-shared
+    import: shared
+    build-depends: advent-of-code:common-library
+
+
 executable day1
-    import:     shared
+    import:     executable-shared
     main-is:    1.hs
 
 executable day2
-    import:     shared
+    import:     executable-shared
     main-is:    2.hs
 
 executable day3
-    import:     shared
+    import:     executable-shared
     main-is:    3.hs
 
 executable day4
-    import:     shared
+    import:     executable-shared
     main-is:    4.hs
 
 executable day5
-    import:     shared
+    import:     executable-shared
     main-is:    5.hs
+
+executable day6
+    import:     executable-shared
+    main-is:    6.hs
