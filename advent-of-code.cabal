@@ -121,3 +121,7 @@ executable day6
 executable day7
     import:     executable-shared
     main-is:    7.hs
+
+executable day8
+    import:     executable-shared
+    main-is:    8.hs
