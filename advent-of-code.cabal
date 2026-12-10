@@ -75,6 +75,7 @@ common shared
                     , extra
                     , MemoTrie
                     , linearEqSolver
+                    , mtl
 
     -- Directories containing source files.
     hs-source-dirs:   2026/haskell
@@ -125,3 +126,7 @@ executable day7
 executable day8
     import:     executable-shared
     main-is:    8.hs
+
+executable day9
+    import:     executable-shared
+    main-is:    9.hs
