@@ -64,6 +64,7 @@ common shared
                     , OverloadedStrings
                     , NumericUnderscores
                     , LambdaCase
+                    , BangPatterns
 
     -- Other library packages from which modules are imported.
     build-depends:    base ^>=4.22.0.0
@@ -75,7 +76,8 @@ common shared
                     , extra
                     , MemoTrie
                     , linearEqSolver
-                    , mtl
+                    , fgl
+                    , pqueue
 
     -- Directories containing source files.
     hs-source-dirs:   2026/haskell
@@ -87,7 +89,7 @@ common shared
 library common-library
     import: shared
     hs-source-dirs: 2026/haskell/common
-    exposed-modules: Common
+    exposed-modules:  Common
 
 
 common executable-shared
@@ -130,3 +132,7 @@ executable day8
 executable day9
     import:     executable-shared
     main-is:    9.hs
+
+executable day10
+    import:     executable-shared
+    main-is:    10.hs
