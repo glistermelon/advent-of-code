@@ -78,6 +78,8 @@ common shared
                     , linearEqSolver
                     , fgl
                     , pqueue
+                    , vector
+                    , vector-algorithms
 
     -- Directories containing source files.
     hs-source-dirs:   2026/haskell
@@ -136,3 +138,7 @@ executable day9
 executable day10
     import:     executable-shared
     main-is:    10.hs
+
+executable day11
+    import:     executable-shared
+    main-is:    11.hs
